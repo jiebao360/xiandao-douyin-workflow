@@ -1,0 +1,21 @@
+# 虾导抖音工作流技能系统 - Python 依赖
+
+# 核心依赖
+requests>=2.31.0
+playwright>=1.40.0
+
+# 数据处理
+pandas>=2.0.0
+numpy>=1.24.0
+
+# 飞书集成
+python-dotenv>=1.0.0
+
+# 工具库
+click>=8.1.0
+rich>=13.0.0
+
+# 开发依赖
+pytest>=7.4.0
+black>=23.0.0
+flake8>=6.0.0
